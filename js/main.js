@@ -36,14 +36,25 @@
     {
       id: 1,
       name: "Single Bottle",
+      size: "35cl",
+      price: 500,
+      description: "Perfect for personal refreshment",
+      image: "images/35cl image.webp",
+      badge: "Popular",
+    },
+    
+    {
+      id: 2,
+      name: "Large Bottle",
       size: "50cl",
       price: 1000,
-      description: "Perfect for personal refreshment",
+      description: "perfect for personal refreshment",
       image: "images/50cl.png",
       badge: "Popular",
     },
+
     {
-      id: 2,
+      id: 3,
       name: "Large Bottle",
       size: "1 Litre",
       price: 3000,
@@ -52,7 +63,7 @@
       badge: null,
     },
     {
-      id: 3,
+      id: 4,
       name: "Party Keg",
       size: "5 Litres",
       price: 6000,
@@ -61,7 +72,7 @@
       badge: "Event Special",
     },
     {
-      id: 4,
+      id: 5,
       name: "Bulk Order",
       size: "Custom",
       price: 0,
